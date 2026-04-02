@@ -51,7 +51,7 @@ Preparing for full-stack developer roles
 🤝 Connect With Me
 
 💼 LinkedIn: https://www.linkedin.com/in/ashmita-shrivas-566265202/
-🌐 Portfolio: https://ashmita.onrender.com/
+🌐 Portfolio: https://updated-portfolio-five-sand.vercel.app/
 📧 Email: shrivasashmita@gmail.com
 
 ⭐ If you like my work, consider giving a star to my repositories!
