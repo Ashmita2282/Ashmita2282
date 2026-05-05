@@ -1,5 +1,5 @@
 Hi 👋 I'm Ashmita Shrivas
-Full-Stack Developer | MERN Stack | Passionate About Clean UI & Real-World Projects
+Project Manager | Full-Stack Developer | MERN Stack | Passionate About Clean UI & Real-World Projects
 
 Welcome to my GitHub! I love building user-friendly, interactive, and scalable web applications. I enjoy turning ideas into functional products with clean code and captivating UI/UX.
 
